@@ -1,0 +1,640 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: system-monitor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos/system-monitor/issues\n"
+"POT-Creation-Date: 2026-11-23 23:43+0800\n"
+"PO-Revision-Date: 2026-12-06 18:15+0200\n"
+"Last-Translator: Ayman Salem <slayerbuggy9@gmail.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. TRANSLATORS: a browser's helper process, such as "Chromium (Renderer)".
+#: src/monitor.cpp src/processlist.cpp
+#, python-brace-format
+msgid "{name} ({helper})"
+msgstr "{name} ({helper})"
+
+#: src/monitor.cpp
+msgid "The process has already exited."
+msgstr "انتهت العملية بالفعل."
+
+#: src/monitor.cpp
+msgid "The application has already quit."
+msgstr "تم إنهاء التطبيق بالفعل."
+
+#: src/monitor.cpp
+msgid "This application cannot be quit here."
+msgstr "لا يمكن إنهاء هذا التطبيق من هنا."
+
+#: src/monitor.cpp
+msgid "This process cannot be ended here."
+msgstr "لا يمكن إنهاء هذه العملية من هنا."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to open the process: {error}"
+msgstr "تعذر فتح العملية: {error}"
+
+#: src/monitor.cpp
+msgid "You can only end your own processes."
+msgstr "يمكنك إنهاء عملياتك فقط."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to end the process: {error}"
+msgstr "تعذر إنهاء العملية: {error}"
+
+#: src/monitor.cpp
+msgid "B"
+msgstr "بايت"
+
+#: src/monitor.cpp
+msgid "KiB"
+msgstr "ك.بايت"
+
+#: src/monitor.cpp
+msgid "MiB"
+msgstr "م.بايت"
+
+#: src/monitor.cpp
+msgid "GiB"
+msgstr "ج.بايت"
+
+#: src/monitor.cpp
+msgid "TiB"
+msgstr "ت.بايت"
+
+#. TRANSLATORS: a size, such as "1.5 MiB".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{value} {unit}"
+msgstr "{value} {unit}"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{size}/s"
+msgstr "{size}/ث"
+
+#. TRANSLATORS: days and hours, such as "3 d 4 h".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{days} d {hours} h"
+msgstr "{days} ي {hours} س"
+
+#. TRANSLATORS: hours and minutes, such as "2 h 5 min".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{hours} h {minutes} min"
+msgstr "{hours} س {minutes} د"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{minutes} min"
+msgstr "{minutes} د"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{seconds} s"
+msgstr "{seconds} ث"
+
+#: src/procreader.cpp
+msgid "Running"
+msgstr "قيد التشغيل"
+
+#: src/procreader.cpp
+msgid "Sleeping"
+msgstr "نائمة"
+
+#: src/procreader.cpp
+msgid "Waiting for I/O"
+msgstr "بانتظار الإدخال/الإخراج"
+
+#: src/procreader.cpp
+msgid "Stopped"
+msgstr "متوقفة"
+
+#: src/procreader.cpp
+msgid "Zombie"
+msgstr "زومبي"
+
+#: src/procreader.cpp
+msgid "Renderer"
+msgstr "العارض"
+
+#: src/procreader.cpp
+msgid "Extension"
+msgstr "إضافة"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "GPU"
+msgstr "معالج الرسوميات"
+
+#: src/procreader.cpp
+msgid "Zygote"
+msgstr "مُنشئ العمليات"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "Network"
+msgstr "الشبكة"
+
+#: src/procreader.cpp
+msgid "Audio"
+msgstr "الصوت"
+
+#: src/procreader.cpp src/views/resourcepage.cpp
+msgid "Storage"
+msgstr "التخزين"
+
+#: src/procreader.cpp
+msgid "Video Capture"
+msgstr "التقاط الفيديو"
+
+#: src/procreader.cpp
+msgid "Utility"
+msgstr "أداة مساعدة"
+
+#: src/procreader.cpp
+msgid "System information is unavailable."
+msgstr "معلومات النظام غير متوفرة."
+
+#: src/views/chartcard.cpp
+msgid "Now"
+msgstr "الآن"
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Processes"
+msgstr "العمليات"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "CPU"
+msgstr "المعالج"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "Memory"
+msgstr "الذاكرة"
+
+#: src/views/mainwindow.cpp
+msgid "Disk"
+msgstr "القرص"
+
+#. TRANSLATORS: one of several GPUs in the sidebar, such as "GPU 2".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "GPU {number}"
+msgstr "معالج الرسوميات {number}"
+
+#: src/views/mainwindow.cpp cutefish-system-monitor.desktop
+msgid "System Monitor"
+msgstr "مراقب النظام"
+
+#: src/views/mainwindow.cpp
+msgid "Details"
+msgstr "التفاصيل"
+
+#: src/views/mainwindow.cpp
+msgid "Copy Process ID"
+msgstr "نسخ معرّف العملية"
+
+#: src/views/mainwindow.cpp
+msgid "Quit"
+msgstr "إنهاء"
+
+#: src/views/mainwindow.cpp
+msgid "Force Quit"
+msgstr "إنهاء إجباري"
+
+#: src/views/mainwindow.cpp
+msgid "About System Monitor"
+msgstr "حول مراقب النظام"
+
+#: src/views/mainwindow.cpp
+msgid "Hide System Monitor"
+msgstr "إخفاء مراقب النظام"
+
+#: src/views/mainwindow.cpp
+msgid "Quit System Monitor"
+msgstr "إنهاء مراقب النظام"
+
+#: src/views/mainwindow.cpp
+msgid "Edit"
+msgstr "تحرير"
+
+#: src/views/mainwindow.cpp
+msgid "Find"
+msgstr "بحث"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "عرض"
+
+#: src/views/mainwindow.cpp
+msgid "Window"
+msgstr "نافذة"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "تصغير"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "تكبير/تصغير"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every Second"
+msgstr "التحديث كل ثانية"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 2 Seconds"
+msgstr "التحديث كل ثانيتين"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 5 Seconds"
+msgstr "التحديث كل 5 ثوانٍ"
+
+#: src/views/mainwindow.cpp
+msgid "Shows what your computer is doing."
+msgstr "يعرض ما يفعله حاسوبك."
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Force quit {name}?"
+msgstr "هل تريد إنهاء {name} إجباريًا؟"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Quit {name}?"
+msgstr "هل تريد إنهاء {name}؟"
+
+#: src/views/mainwindow.cpp
+msgid "All of its processes will stop immediately. Unsaved work may be lost."
+msgstr "ستتوقف جميع عملياته فورًا. قد يُفقد العمل غير المحفوظ."
+
+#: src/views/mainwindow.cpp
+msgid "The application will be asked to quit. Unsaved work may be lost."
+msgstr "سيُطلب من التطبيق الإنهاء. قد يُفقد العمل غير المحفوظ."
+
+#: src/views/mainwindow.cpp
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "ستتوقف العملية فورًا. قد يُفقد العمل غير المحفوظ."
+
+#: src/views/mainwindow.cpp
+msgid "The process will be asked to quit. Unsaved work may be lost."
+msgstr "سيُطلب من العملية الإنهاء. قد يُفقد العمل غير المحفوظ."
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Collecting data…"
+msgstr "جارٍ جمع البيانات…"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{n} logical processor"
+msgid_plural "{n} logical processors"
+msgstr[0] "{n} معالج منطقي"
+msgstr[1] "معالج منطقي واحد"
+msgstr[2] "معالجان منطقيان"
+msgstr[3] "{n} معالجات منطقية"
+msgstr[4] "{n} معالجًا منطقيًا"
+msgstr[5] "{n} معالج منطقي"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Write {rate}"
+msgstr "كتابة {rate}"
+
+#: src/views/mainwindow.cpp src/views/resourcepage.cpp
+msgid "Powered off"
+msgstr "متوقف عن التشغيل"
+
+#: src/views/processdetails.cpp
+msgid "Command"
+msgstr "الأمر"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "Name"
+msgstr "الاسم"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "PID"
+msgstr "معرّف العملية"
+
+#: src/views/processdetails.cpp
+msgid "Resident memory"
+msgstr "الذاكرة المقيمة"
+
+#: src/views/processdetails.cpp
+msgid "Disk read"
+msgstr "قراءة القرص"
+
+#: src/views/processdetails.cpp
+msgid "Disk write"
+msgstr "كتابة القرص"
+
+#: src/views/processdetails.cpp
+msgid "Threads"
+msgstr "خيوط التنفيذ"
+
+#: src/views/processdetails.cpp
+msgid "Running time"
+msgstr "مدة التشغيل"
+
+#: src/views/processdetails.cpp
+msgid "Open files"
+msgstr "الملفات المفتوحة"
+
+#: src/views/processdetails.cpp
+msgid "Parent process"
+msgstr "العملية الأصل"
+
+#: src/views/processdetails.cpp
+msgid "Nice value"
+msgstr "قيمة الأولوية (Nice)"
+
+#: src/views/processdetails.cpp
+msgid "Unit"
+msgstr "الوحدة"
+
+#: src/views/processdetails.cpp
+msgid "Executable"
+msgstr "الملف التنفيذي"
+
+#: src/views/processdetails.cpp
+msgid "Application quit"
+msgstr "تم إنهاء التطبيق"
+
+#: src/views/processdetails.cpp
+msgid "Process exited"
+msgstr "انتهت العملية"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "PID {pid}"
+msgstr "معرّف العملية {pid}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{count} process"
+msgid_plural "{count} processes"
+msgstr[0] "{count} عملية"
+msgstr[1] "عملية واحدة"
+msgstr[2] "عمليتان"
+msgstr[3] "{count} عمليات"
+msgstr[4] "{count} عملية"
+msgstr[5] "{count} عملية"
+
+#. TRANSLATORS: a disk rate and the amount since the process started, such as "1.2 MiB/s, 340.5 MiB in total".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{rate}, {total} in total"
+msgstr "{rate}، الإجمالي {total}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{name} ({pid})"
+msgstr "{name} ({pid})"
+
+#. TRANSLATORS: how long a process has run and when it started, such as "2 h 5 min, since 14:03".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{duration}, since {time}"
+msgstr "{duration}، منذ {time}"
+
+#: src/views/processdetails.cpp
+msgid "Application Details"
+msgstr "تفاصيل التطبيق"
+
+#: src/views/processdetails.cpp
+msgid "Process Details"
+msgstr "تفاصيل العملية"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Read"
+msgstr "القراءة"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Write"
+msgstr "الكتابة"
+
+#: src/views/processespage.cpp
+msgid "Applications"
+msgstr "التطبيقات"
+
+#: src/views/processespage.cpp
+msgid "My Processes"
+msgstr "عملياتي"
+
+#: src/views/processespage.cpp
+msgid "All Processes"
+msgstr "جميع العمليات"
+
+#: src/views/processespage.cpp
+msgid "Search processes"
+msgstr "البحث في العمليات"
+
+#: src/views/processespage.cpp
+msgid "No applications found"
+msgstr "لم يُعثر على تطبيقات"
+
+#: src/views/processespage.cpp
+msgid "No processes found"
+msgstr "لم يُعثر على عمليات"
+
+#: src/views/processespage.cpp
+msgid "Try a different name, user, or process ID."
+msgstr "جرّب اسمًا أو مستخدمًا أو معرّف عملية مختلفًا."
+
+#: src/views/resourcepage.cpp
+msgid "Logical processors"
+msgstr "المعالجات المنطقية"
+
+#: src/views/resourcepage.cpp
+msgid "In use"
+msgstr "قيد الاستخدام"
+
+#: src/views/resourcepage.cpp
+msgid "Available"
+msgstr "المتاح"
+
+#: src/views/resourcepage.cpp
+msgid "Cached"
+msgstr "المخبّأة"
+
+#: src/views/resourcepage.cpp
+msgid "Total memory"
+msgstr "إجمالي الذاكرة"
+
+#: src/views/resourcepage.cpp
+msgid "Swap"
+msgstr "مساحة المبادلة"
+
+#: src/views/resourcepage.cpp
+msgid "Download"
+msgstr "التنزيل"
+
+#: src/views/resourcepage.cpp
+msgid "Upload"
+msgstr "الرفع"
+
+#: src/views/resourcepage.cpp
+msgid "Total received"
+msgstr "إجمالي المستلَم"
+
+#: src/views/resourcepage.cpp
+msgid "Total sent"
+msgstr "إجمالي المرسَل"
+
+#: src/views/resourcepage.cpp
+msgid "Network interfaces"
+msgstr "واجهات الشبكة"
+
+#: src/views/resourcepage.cpp
+msgid "State"
+msgstr "الحالة"
+
+#: src/views/resourcepage.cpp
+msgid "Hardware address"
+msgstr "عنوان العتاد"
+
+#: src/views/resourcepage.cpp
+msgid "Device"
+msgstr "الجهاز"
+
+#: src/views/resourcepage.cpp
+msgid "Capacity"
+msgstr "السعة"
+
+#: src/views/resourcepage.cpp
+msgid "Used"
+msgstr "المستخدم"
+
+#: src/views/resourcepage.cpp
+msgid "File system"
+msgstr "نظام الملفات"
+
+#: src/views/resourcepage.cpp
+msgid "Driver"
+msgstr "برنامج التشغيل"
+
+#: src/views/resourcepage.cpp
+msgid "Activity"
+msgstr "النشاط"
+
+#: src/views/resourcepage.cpp
+msgid "Video encoder"
+msgstr "مُرمّز الفيديو"
+
+#: src/views/resourcepage.cpp
+msgid "Video decoder"
+msgstr "فاكّ ترميز الفيديو"
+
+#: src/views/resourcepage.cpp
+msgid "Temperature"
+msgstr "درجة الحرارة"
+
+#: src/views/resourcepage.cpp
+msgid "Clock speed"
+msgstr "تردد الساعة"
+
+#: src/views/resourcepage.cpp
+msgid "Memory clock"
+msgstr "تردد الذاكرة"
+
+#: src/views/resourcepage.cpp
+msgid "Video memory"
+msgstr "ذاكرة الفيديو"
+
+#: src/views/resourcepage.cpp
+msgid "Power"
+msgstr "الطاقة"
+
+#: src/views/resourcepage.cpp
+msgid "Processor activity"
+msgstr "نشاط المعالج"
+
+#: src/views/resourcepage.cpp
+msgid "Memory usage"
+msgstr "استخدام الذاكرة"
+
+#: src/views/resourcepage.cpp
+msgid "Network activity"
+msgstr "نشاط الشبكة"
+
+#: src/views/resourcepage.cpp
+msgid "Disk activity"
+msgstr "نشاط القرص"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics activity"
+msgstr "نشاط الرسوميات"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics temperature"
+msgstr "درجة حرارة الرسوميات"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total} in use"
+msgstr "{used} من {total} قيد الاستخدام"
+
+#: src/views/resourcepage.cpp
+msgid "Physical network interfaces"
+msgstr "واجهات الشبكة الفعلية"
+
+#: src/views/resourcepage.cpp
+msgid "Physical disks"
+msgstr "الأقراص الفعلية"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} ثانية"
+msgstr[1] "ثانية واحدة"
+msgstr[2] "ثانيتان"
+msgstr[3] "{n} ثوانٍ"
+msgstr[4] "{n} ثانية"
+msgstr[5] "{n} ثانية"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "CPU {number}"
+msgstr "المعالج {number}"
+
+#: src/views/resourcepage.cpp
+msgid "Not configured"
+msgstr "غير مُعدّ"
+
+#: src/views/resourcepage.cpp
+msgid "Connected"
+msgstr "متصل"
+
+#: src/views/resourcepage.cpp
+msgid "Disconnected"
+msgstr "غير متصل"
+
+#: src/views/resourcepage.cpp
+msgid "Unknown"
+msgstr "غير معروف"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total}"
+msgstr "{used} من {total}"
+
+#: src/views/resourcepage.cpp
+msgid "Active"
+msgstr "نشط"
+
+#: cutefish-system-monitor.desktop
+msgid "View resource usage and manage running processes"
+msgstr "عرض استخدام الموارد وإدارة العمليات قيد التشغيل"
+
+#: cutefish-system-monitor.desktop
+msgid "CPU;Memory;Network;Disk;Processes;"
+msgstr "المعالج;الذاكرة;الشبكة;القرص;العمليات;"
