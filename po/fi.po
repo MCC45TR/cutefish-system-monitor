@@ -1,0 +1,627 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-system-monitor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-23 23:43+0800\n"
+"PO-Revision-Date: 2026-11-23 23:43+0800\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. TRANSLATORS: a browser's helper process, such as "Chromium (Renderer)".
+#: src/monitor.cpp src/processlist.cpp
+#, python-brace-format
+msgid "{name} ({helper})"
+msgstr "{name} ({helper})"
+
+#: src/monitor.cpp
+msgid "The process has already exited."
+msgstr "Prosessi on jo päättynyt."
+
+#: src/monitor.cpp
+msgid "The application has already quit."
+msgstr "Sovellus on jo sulkeutunut."
+
+#: src/monitor.cpp
+msgid "This application cannot be quit here."
+msgstr "Tätä sovellusta ei voi lopettaa tästä."
+
+#: src/monitor.cpp
+msgid "This process cannot be ended here."
+msgstr "Tätä prosessia ei voi lopettaa tästä."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to open the process: {error}"
+msgstr "Prosessia ei voi avata: {error}"
+
+#: src/monitor.cpp
+msgid "You can only end your own processes."
+msgstr "Voit lopettaa vain omia prosessejasi."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to end the process: {error}"
+msgstr "Prosessia ei voi lopettaa: {error}"
+
+#: src/monitor.cpp
+msgid "B"
+msgstr "tavua"
+
+#: src/monitor.cpp
+msgid "KiB"
+msgstr "KiB"
+
+#: src/monitor.cpp
+msgid "MiB"
+msgstr "MiB"
+
+#: src/monitor.cpp
+msgid "GiB"
+msgstr "GiB"
+
+#: src/monitor.cpp
+msgid "TiB"
+msgstr "TiB"
+
+#. TRANSLATORS: a size, such as "1.5 MiB".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{value} {unit}"
+msgstr "{value} {unit}"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{size}/s"
+msgstr "{size}/s"
+
+#. TRANSLATORS: days and hours, such as "3 d 4 h".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{days} d {hours} h"
+msgstr "{days} pv {hours} t"
+
+#. TRANSLATORS: hours and minutes, such as "2 h 5 min".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{hours} h {minutes} min"
+msgstr "{hours} t {minutes} min"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{minutes} min"
+msgstr "{minutes} min"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+#: src/procreader.cpp
+msgid "Running"
+msgstr "Käynnissä"
+
+#: src/procreader.cpp
+msgid "Sleeping"
+msgstr "Lepotilassa"
+
+#: src/procreader.cpp
+msgid "Waiting for I/O"
+msgstr "Odottaa I/O:ta"
+
+#: src/procreader.cpp
+msgid "Stopped"
+msgstr "Pysäytetty"
+
+#: src/procreader.cpp
+msgid "Zombie"
+msgstr "Zombie"
+
+#: src/procreader.cpp
+msgid "Renderer"
+msgstr "Hahmonnin"
+
+#: src/procreader.cpp
+msgid "Extension"
+msgstr "Laajennus"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "GPU"
+msgstr "GPU"
+
+#: src/procreader.cpp
+msgid "Zygote"
+msgstr "Zygote"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "Network"
+msgstr "Verkko"
+
+#: src/procreader.cpp
+msgid "Audio"
+msgstr "Ääni"
+
+#: src/procreader.cpp src/views/resourcepage.cpp
+msgid "Storage"
+msgstr "Tallennustila"
+
+#: src/procreader.cpp
+msgid "Video Capture"
+msgstr "Videokaappaus"
+
+#: src/procreader.cpp
+msgid "Utility"
+msgstr "Apuohjelma"
+
+#: src/procreader.cpp
+msgid "System information is unavailable."
+msgstr "Järjestelmätiedot eivät ole käytettävissä."
+
+#: src/views/chartcard.cpp
+msgid "Now"
+msgstr "Nyt"
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Processes"
+msgstr "Prosessit"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "CPU"
+msgstr "Suoritin"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "Memory"
+msgstr "Muisti"
+
+#: src/views/mainwindow.cpp
+msgid "Disk"
+msgstr "Levy"
+
+#. TRANSLATORS: one of several GPUs in the sidebar, such as "GPU 2".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "GPU {number}"
+msgstr "GPU {number}"
+
+#: src/views/mainwindow.cpp cutefish-system-monitor.desktop
+msgid "System Monitor"
+msgstr "Järjestelmän valvonta"
+
+#: src/views/mainwindow.cpp
+msgid "Details"
+msgstr "Tiedot"
+
+#: src/views/mainwindow.cpp
+msgid "Copy Process ID"
+msgstr "Kopioi prosessin tunnus"
+
+#: src/views/mainwindow.cpp
+msgid "Quit"
+msgstr "Lopeta"
+
+#: src/views/mainwindow.cpp
+msgid "Force Quit"
+msgstr "Pakota lopetus"
+
+#: src/views/mainwindow.cpp
+msgid "About System Monitor"
+msgstr "Tietoja Järjestelmän valvonta -sovelluksesta"
+
+#: src/views/mainwindow.cpp
+msgid "Hide System Monitor"
+msgstr "Kätke Järjestelmän valvonta"
+
+#: src/views/mainwindow.cpp
+msgid "Quit System Monitor"
+msgstr "Lopeta Järjestelmän valvonta"
+
+#: src/views/mainwindow.cpp
+msgid "Edit"
+msgstr "Muokkaa"
+
+#: src/views/mainwindow.cpp
+msgid "Find"
+msgstr "Etsi"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Näytä"
+
+#: src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Ikkuna"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Pienennä"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Zoomaa"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every Second"
+msgstr "Päivitä sekunnin välein"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 2 Seconds"
+msgstr "Päivitä 2 sekunnin välein"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 5 Seconds"
+msgstr "Päivitä 5 sekunnin välein"
+
+#: src/views/mainwindow.cpp
+msgid "Shows what your computer is doing."
+msgstr "Näyttää, mitä tietokone tekee."
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Force quit {name}?"
+msgstr "Pakotetaanko sovellus {name} lopettamaan?"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Quit {name}?"
+msgstr "Lopetetaanko {name}?"
+
+#: src/views/mainwindow.cpp
+msgid "All of its processes will stop immediately. Unsaved work may be lost."
+msgstr "Kaikki sen prosessit pysähtyvät heti. Tallentamattomat työt voivat kadota."
+
+#: src/views/mainwindow.cpp
+msgid "The application will be asked to quit. Unsaved work may be lost."
+msgstr "Sovellusta pyydetään sulkeutumaan. Tallentamattomat työt voivat kadota."
+
+#: src/views/mainwindow.cpp
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Prosessi pysähtyy heti. Tallentamattomat työt voivat kadota."
+
+#: src/views/mainwindow.cpp
+msgid "The process will be asked to quit. Unsaved work may be lost."
+msgstr "Prosessia pyydetään sulkeutumaan. Tallentamattomat työt voivat kadota."
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Collecting data…"
+msgstr "Kerätään tietoja…"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{n} logical processor"
+msgid_plural "{n} logical processors"
+msgstr[0] "{n} looginen suoritin"
+msgstr[1] "{n} loogista suoritinta"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Write {rate}"
+msgstr "Kirjoitus {rate}"
+
+#: src/views/mainwindow.cpp src/views/resourcepage.cpp
+msgid "Powered off"
+msgstr "Sammutettu"
+
+#: src/views/processdetails.cpp
+msgid "Command"
+msgstr "Komento"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "Name"
+msgstr "Nimi"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "PID"
+msgstr "PID"
+
+#: src/views/processdetails.cpp
+msgid "Resident memory"
+msgstr "Fyysinen muisti"
+
+#: src/views/processdetails.cpp
+msgid "Disk read"
+msgstr "Levyn luku"
+
+#: src/views/processdetails.cpp
+msgid "Disk write"
+msgstr "Levyn kirjoitus"
+
+#: src/views/processdetails.cpp
+msgid "Threads"
+msgstr "Säikeet"
+
+#: src/views/processdetails.cpp
+msgid "Running time"
+msgstr "Käyntiaika"
+
+#: src/views/processdetails.cpp
+msgid "Open files"
+msgstr "Avoimet tiedostot"
+
+#: src/views/processdetails.cpp
+msgid "Parent process"
+msgstr "Emoprosessi"
+
+#: src/views/processdetails.cpp
+msgid "Nice value"
+msgstr "Nice-arvo"
+
+#: src/views/processdetails.cpp
+msgid "Unit"
+msgstr "Yksikkö"
+
+#: src/views/processdetails.cpp
+msgid "Executable"
+msgstr "Suoritettava tiedosto"
+
+#: src/views/processdetails.cpp
+msgid "Application quit"
+msgstr "Sovellus sulkeutui"
+
+#: src/views/processdetails.cpp
+msgid "Process exited"
+msgstr "Prosessi päättyi"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "PID {pid}"
+msgstr "PID {pid}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{count} process"
+msgid_plural "{count} processes"
+msgstr[0] "{count} prosessi"
+msgstr[1] "{count} prosessia"
+
+#. TRANSLATORS: a disk rate and the amount since the process started, such as "1.2 MiB/s, 340.5 MiB in total".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{rate}, {total} in total"
+msgstr "{rate}, yhteensä {total}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{name} ({pid})"
+msgstr "{name} ({pid})"
+
+#. TRANSLATORS: how long a process has run and when it started, such as "2 h 5 min, since 14:03".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{duration}, since {time}"
+msgstr "{duration}, alkaen {time}"
+
+#: src/views/processdetails.cpp
+msgid "Application Details"
+msgstr "Sovelluksen tiedot"
+
+#: src/views/processdetails.cpp
+msgid "Process Details"
+msgstr "Prosessin tiedot"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Read"
+msgstr "Luku"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Write"
+msgstr "Kirjoitus"
+
+#: src/views/processespage.cpp
+msgid "Applications"
+msgstr "Sovellukset"
+
+#: src/views/processespage.cpp
+msgid "My Processes"
+msgstr "Omat prosessit"
+
+#: src/views/processespage.cpp
+msgid "All Processes"
+msgstr "Kaikki prosessit"
+
+#: src/views/processespage.cpp
+msgid "Search processes"
+msgstr "Hae prosesseja"
+
+#: src/views/processespage.cpp
+msgid "No applications found"
+msgstr "Sovelluksia ei löytynyt"
+
+#: src/views/processespage.cpp
+msgid "No processes found"
+msgstr "Prosesseja ei löytynyt"
+
+#: src/views/processespage.cpp
+msgid "Try a different name, user, or process ID."
+msgstr "Kokeile toista nimeä, käyttäjää tai prosessitunnusta."
+
+#: src/views/resourcepage.cpp
+msgid "Logical processors"
+msgstr "Loogiset suorittimet"
+
+#: src/views/resourcepage.cpp
+msgid "In use"
+msgstr "Käytössä"
+
+#: src/views/resourcepage.cpp
+msgid "Available"
+msgstr "Käytettävissä"
+
+#: src/views/resourcepage.cpp
+msgid "Cached"
+msgstr "Välimuistissa"
+
+#: src/views/resourcepage.cpp
+msgid "Total memory"
+msgstr "Muisti yhteensä"
+
+#: src/views/resourcepage.cpp
+msgid "Swap"
+msgstr "Sivutus"
+
+#: src/views/resourcepage.cpp
+msgid "Download"
+msgstr "Lataus"
+
+#: src/views/resourcepage.cpp
+msgid "Upload"
+msgstr "Lähetys"
+
+#: src/views/resourcepage.cpp
+msgid "Total received"
+msgstr "Vastaanotettu yhteensä"
+
+#: src/views/resourcepage.cpp
+msgid "Total sent"
+msgstr "Lähetetty yhteensä"
+
+#: src/views/resourcepage.cpp
+msgid "Network interfaces"
+msgstr "Verkkoliitännät"
+
+#: src/views/resourcepage.cpp
+msgid "State"
+msgstr "Tila"
+
+#: src/views/resourcepage.cpp
+msgid "Hardware address"
+msgstr "Laiteosoite"
+
+#: src/views/resourcepage.cpp
+msgid "Device"
+msgstr "Laite"
+
+#: src/views/resourcepage.cpp
+msgid "Capacity"
+msgstr "Kapasiteetti"
+
+#: src/views/resourcepage.cpp
+msgid "Used"
+msgstr "Käytetty"
+
+#: src/views/resourcepage.cpp
+msgid "File system"
+msgstr "Tiedostojärjestelmä"
+
+#: src/views/resourcepage.cpp
+msgid "Driver"
+msgstr "Ajuri"
+
+#: src/views/resourcepage.cpp
+msgid "Activity"
+msgstr "Toiminta"
+
+#: src/views/resourcepage.cpp
+msgid "Video encoder"
+msgstr "Videokoodain"
+
+#: src/views/resourcepage.cpp
+msgid "Video decoder"
+msgstr "Videodekoodain"
+
+#: src/views/resourcepage.cpp
+msgid "Temperature"
+msgstr "Lämpötila"
+
+#: src/views/resourcepage.cpp
+msgid "Clock speed"
+msgstr "Kellotaajuus"
+
+#: src/views/resourcepage.cpp
+msgid "Memory clock"
+msgstr "Muistin kellotaajuus"
+
+#: src/views/resourcepage.cpp
+msgid "Video memory"
+msgstr "Näyttömuisti"
+
+#: src/views/resourcepage.cpp
+msgid "Power"
+msgstr "Virta"
+
+#: src/views/resourcepage.cpp
+msgid "Processor activity"
+msgstr "Suorittimen käyttö"
+
+#: src/views/resourcepage.cpp
+msgid "Memory usage"
+msgstr "Muistin käyttö"
+
+#: src/views/resourcepage.cpp
+msgid "Network activity"
+msgstr "Verkon käyttö"
+
+#: src/views/resourcepage.cpp
+msgid "Disk activity"
+msgstr "Levyn käyttö"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics activity"
+msgstr "Grafiikkasuorittimen käyttö"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics temperature"
+msgstr "Grafiikkasuorittimen lämpötila"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total} in use"
+msgstr "{used}/{total} käytössä"
+
+#: src/views/resourcepage.cpp
+msgid "Physical network interfaces"
+msgstr "Fyysiset verkkoliitännät"
+
+#: src/views/resourcepage.cpp
+msgid "Physical disks"
+msgstr "Fyysiset levyt"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} sekunti"
+msgstr[1] "{n} sekuntia"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "CPU {number}"
+msgstr "Suoritin {number}"
+
+#: src/views/resourcepage.cpp
+msgid "Not configured"
+msgstr "Ei määritetty"
+
+#: src/views/resourcepage.cpp
+msgid "Connected"
+msgstr "Yhdistetty"
+
+#: src/views/resourcepage.cpp
+msgid "Disconnected"
+msgstr "Ei yhdistetty"
+
+#: src/views/resourcepage.cpp
+msgid "Unknown"
+msgstr "Tuntematon"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total}"
+msgstr "{used}/{total}"
+
+#: src/views/resourcepage.cpp
+msgid "Active"
+msgstr "Aktiivinen"
+
+#: cutefish-system-monitor.desktop
+msgid "View resource usage and manage running processes"
+msgstr "Tarkastele resurssien käyttöä ja hallitse käynnissä olevia prosesseja"
+
+#: cutefish-system-monitor.desktop
+msgid "CPU;Memory;Network;Disk;Processes;"
+msgstr "Suoritin;Muisti;Verkko;Levy;Prosessit;"
