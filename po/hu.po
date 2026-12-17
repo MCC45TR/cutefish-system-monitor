@@ -1,0 +1,627 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-system-monitor\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-11-23 23:43+0800\n"
+"PO-Revision-Date: 2026-11-23 23:43+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. TRANSLATORS: a browser's helper process, such as "Chromium (Renderer)".
+#: src/monitor.cpp src/processlist.cpp
+#, python-brace-format
+msgid "{name} ({helper})"
+msgstr "{name} ({helper})"
+
+#: src/monitor.cpp
+msgid "The process has already exited."
+msgstr "A folyamat már kilépett."
+
+#: src/monitor.cpp
+msgid "The application has already quit."
+msgstr "Az alkalmazás már kilépett."
+
+#: src/monitor.cpp
+msgid "This application cannot be quit here."
+msgstr "Ez az alkalmazás nem állítható le innen."
+
+#: src/monitor.cpp
+msgid "This process cannot be ended here."
+msgstr "Ez a folyamat nem állítható le innen."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to open the process: {error}"
+msgstr "Nem sikerült megnyitni a folyamatot: {error}"
+
+#: src/monitor.cpp
+msgid "You can only end your own processes."
+msgstr "Csak a saját folyamatait állíthatja le."
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "Unable to end the process: {error}"
+msgstr "Nem sikerült leállítani a folyamatot: {error}"
+
+#: src/monitor.cpp
+msgid "B"
+msgstr "B"
+
+#: src/monitor.cpp
+msgid "KiB"
+msgstr "KiB"
+
+#: src/monitor.cpp
+msgid "MiB"
+msgstr "MiB"
+
+#: src/monitor.cpp
+msgid "GiB"
+msgstr "GiB"
+
+#: src/monitor.cpp
+msgid "TiB"
+msgstr "TiB"
+
+#. TRANSLATORS: a size, such as "1.5 MiB".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{value} {unit}"
+msgstr "{value} {unit}"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{size}/s"
+msgstr "{size}/s"
+
+#. TRANSLATORS: days and hours, such as "3 d 4 h".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{days} d {hours} h"
+msgstr "{days} nap {hours} ó"
+
+#. TRANSLATORS: hours and minutes, such as "2 h 5 min".
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{hours} h {minutes} min"
+msgstr "{hours} ó {minutes} p"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{minutes} min"
+msgstr "{minutes} p"
+
+#: src/monitor.cpp
+#, python-brace-format
+msgid "{seconds} s"
+msgstr "{seconds} mp"
+
+#: src/procreader.cpp
+msgid "Running"
+msgstr "Fut"
+
+#: src/procreader.cpp
+msgid "Sleeping"
+msgstr "Alvó"
+
+#: src/procreader.cpp
+msgid "Waiting for I/O"
+msgstr "I/O-ra vár"
+
+#: src/procreader.cpp
+msgid "Stopped"
+msgstr "Leállítva"
+
+#: src/procreader.cpp
+msgid "Zombie"
+msgstr "Zombi"
+
+#: src/procreader.cpp
+msgid "Renderer"
+msgstr "Megjelenítő"
+
+#: src/procreader.cpp
+msgid "Extension"
+msgstr "Bővítmény"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "GPU"
+msgstr "GPU"
+
+#: src/procreader.cpp
+msgid "Zygote"
+msgstr "Zygote"
+
+#: src/procreader.cpp src/views/mainwindow.cpp
+msgid "Network"
+msgstr "Hálózat"
+
+#: src/procreader.cpp
+msgid "Audio"
+msgstr "Hang"
+
+#: src/procreader.cpp src/views/resourcepage.cpp
+msgid "Storage"
+msgstr "Tárhely"
+
+#: src/procreader.cpp
+msgid "Video Capture"
+msgstr "Videórögzítés"
+
+#: src/procreader.cpp
+msgid "Utility"
+msgstr "Segédprogram"
+
+#: src/procreader.cpp
+msgid "System information is unavailable."
+msgstr "A rendszeradatok nem érhetők el."
+
+#: src/views/chartcard.cpp
+msgid "Now"
+msgstr "Most"
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Processes"
+msgstr "Folyamatok"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "CPU"
+msgstr "CPU"
+
+#: src/views/mainwindow.cpp src/views/processdetails.cpp
+#: src/views/processespage.cpp
+msgid "Memory"
+msgstr "Memória"
+
+#: src/views/mainwindow.cpp
+msgid "Disk"
+msgstr "Lemez"
+
+#. TRANSLATORS: one of several GPUs in the sidebar, such as "GPU 2".
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "GPU {number}"
+msgstr "GPU {number}"
+
+#: src/views/mainwindow.cpp cutefish-system-monitor.desktop
+msgid "System Monitor"
+msgstr "Rendszerfigyelő"
+
+#: src/views/mainwindow.cpp
+msgid "Details"
+msgstr "Részletek"
+
+#: src/views/mainwindow.cpp
+msgid "Copy Process ID"
+msgstr "Folyamatazonosító (PID) másolása"
+
+#: src/views/mainwindow.cpp
+msgid "Quit"
+msgstr "Kilépés"
+
+#: src/views/mainwindow.cpp
+msgid "Force Quit"
+msgstr "Kényszerített kilépés"
+
+#: src/views/mainwindow.cpp
+msgid "About System Monitor"
+msgstr "A Rendszerfigyelő névjegye"
+
+#: src/views/mainwindow.cpp
+msgid "Hide System Monitor"
+msgstr "A Rendszerfigyelő elrejtése"
+
+#: src/views/mainwindow.cpp
+msgid "Quit System Monitor"
+msgstr "Kilépés a Rendszerfigyelőből"
+
+#: src/views/mainwindow.cpp
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: src/views/mainwindow.cpp
+msgid "Find"
+msgstr "Keresés"
+
+#: src/views/mainwindow.cpp
+msgid "View"
+msgstr "Nézet"
+
+#: src/views/mainwindow.cpp
+msgid "Window"
+msgstr "Ablak"
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr "Minimalizálás"
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr "Maximalizálás"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every Second"
+msgstr "Frissítés másodpercenként"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 2 Seconds"
+msgstr "Frissítés 2 másodpercenként"
+
+#: src/views/mainwindow.cpp
+msgid "Update Every 5 Seconds"
+msgstr "Frissítés 5 másodpercenként"
+
+#: src/views/mainwindow.cpp
+msgid "Shows what your computer is doing."
+msgstr "Megmutatja, min dolgozik a számítógép."
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Force quit {name}?"
+msgstr "Kényszerített kilépés: {name}?"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Quit {name}?"
+msgstr "Kilépteti: {name}?"
+
+#: src/views/mainwindow.cpp
+msgid "All of its processes will stop immediately. Unsaved work may be lost."
+msgstr "Minden folyamata azonnal leáll. A nem mentett adatok elveszhetnek."
+
+#: src/views/mainwindow.cpp
+msgid "The application will be asked to quit. Unsaved work may be lost."
+msgstr "Az alkalmazás felkérést kap a kilépésre. A nem mentett adatok elveszhetnek."
+
+#: src/views/mainwindow.cpp
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "A folyamat azonnal leáll. A nem mentett adatok elveszhetnek."
+
+#: src/views/mainwindow.cpp
+msgid "The process will be asked to quit. Unsaved work may be lost."
+msgstr "A folyamat felkérést kap a kilépésre. A nem mentett adatok elveszhetnek."
+
+#: src/views/mainwindow.cpp src/views/summarycard.cpp
+msgid "Collecting data…"
+msgstr "Adatok gyűjtése…"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "{n} logical processor"
+msgid_plural "{n} logical processors"
+msgstr[0] "{n} logikai processzor"
+msgstr[1] "{n} logikai processzor"
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "Write {rate}"
+msgstr "Írás: {rate}"
+
+#: src/views/mainwindow.cpp src/views/resourcepage.cpp
+msgid "Powered off"
+msgstr "Kikapcsolva"
+
+#: src/views/processdetails.cpp
+msgid "Command"
+msgstr "Parancs"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "Name"
+msgstr "Név"
+
+#: src/views/processdetails.cpp src/views/processespage.cpp
+msgid "PID"
+msgstr "PID"
+
+#: src/views/processdetails.cpp
+msgid "Resident memory"
+msgstr "Rezidens memória"
+
+#: src/views/processdetails.cpp
+msgid "Disk read"
+msgstr "Lemezolvasás"
+
+#: src/views/processdetails.cpp
+msgid "Disk write"
+msgstr "Lemezírás"
+
+#: src/views/processdetails.cpp
+msgid "Threads"
+msgstr "Szálak"
+
+#: src/views/processdetails.cpp
+msgid "Running time"
+msgstr "Futási idő"
+
+#: src/views/processdetails.cpp
+msgid "Open files"
+msgstr "Nyitott fájlok"
+
+#: src/views/processdetails.cpp
+msgid "Parent process"
+msgstr "Szülőfolyamat"
+
+#: src/views/processdetails.cpp
+msgid "Nice value"
+msgstr "Nice-érték"
+
+#: src/views/processdetails.cpp
+msgid "Unit"
+msgstr "Egység"
+
+#: src/views/processdetails.cpp
+msgid "Executable"
+msgstr "Futtatható fájl"
+
+#: src/views/processdetails.cpp
+msgid "Application quit"
+msgstr "Az alkalmazás kilépett"
+
+#: src/views/processdetails.cpp
+msgid "Process exited"
+msgstr "A folyamat kilépett"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "PID {pid}"
+msgstr "PID {pid}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{count} process"
+msgid_plural "{count} processes"
+msgstr[0] "{count} folyamat"
+msgstr[1] "{count} folyamat"
+
+#. TRANSLATORS: a disk rate and the amount since the process started, such as "1.2 MiB/s, 340.5 MiB in total".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{rate}, {total} in total"
+msgstr "{rate}, összesen {total}"
+
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{name} ({pid})"
+msgstr "{name} ({pid})"
+
+#. TRANSLATORS: how long a process has run and when it started, such as "2 h 5 min, since 14:03".
+#: src/views/processdetails.cpp
+#, python-brace-format
+msgid "{duration}, since {time}"
+msgstr "{duration}, {time} óta"
+
+#: src/views/processdetails.cpp
+msgid "Application Details"
+msgstr "Alkalmazás részletei"
+
+#: src/views/processdetails.cpp
+msgid "Process Details"
+msgstr "Folyamat részletei"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Read"
+msgstr "Olvasás"
+
+#: src/views/processespage.cpp src/views/resourcepage.cpp
+msgid "Write"
+msgstr "Írás"
+
+#: src/views/processespage.cpp
+msgid "Applications"
+msgstr "Alkalmazások"
+
+#: src/views/processespage.cpp
+msgid "My Processes"
+msgstr "Saját folyamatok"
+
+#: src/views/processespage.cpp
+msgid "All Processes"
+msgstr "Összes folyamat"
+
+#: src/views/processespage.cpp
+msgid "Search processes"
+msgstr "Folyamatok keresése"
+
+#: src/views/processespage.cpp
+msgid "No applications found"
+msgstr "Nem találhatók alkalmazások"
+
+#: src/views/processespage.cpp
+msgid "No processes found"
+msgstr "Nem találhatók folyamatok"
+
+#: src/views/processespage.cpp
+msgid "Try a different name, user, or process ID."
+msgstr "Próbáljon meg másik nevet, felhasználót vagy folyamatazonosítót (PID)."
+
+#: src/views/resourcepage.cpp
+msgid "Logical processors"
+msgstr "Logikai processzorok"
+
+#: src/views/resourcepage.cpp
+msgid "In use"
+msgstr "Használatban"
+
+#: src/views/resourcepage.cpp
+msgid "Available"
+msgstr "Elérhető"
+
+#: src/views/resourcepage.cpp
+msgid "Cached"
+msgstr "Gyorsítótárazott"
+
+#: src/views/resourcepage.cpp
+msgid "Total memory"
+msgstr "Összes memória"
+
+#: src/views/resourcepage.cpp
+msgid "Swap"
+msgstr "Lapozóterület"
+
+#: src/views/resourcepage.cpp
+msgid "Download"
+msgstr "Letöltés"
+
+#: src/views/resourcepage.cpp
+msgid "Upload"
+msgstr "Feltöltés"
+
+#: src/views/resourcepage.cpp
+msgid "Total received"
+msgstr "Összes fogadott"
+
+#: src/views/resourcepage.cpp
+msgid "Total sent"
+msgstr "Összes küldött"
+
+#: src/views/resourcepage.cpp
+msgid "Network interfaces"
+msgstr "Hálózati csatolók"
+
+#: src/views/resourcepage.cpp
+msgid "State"
+msgstr "Állapot"
+
+#: src/views/resourcepage.cpp
+msgid "Hardware address"
+msgstr "Hardvercím"
+
+#: src/views/resourcepage.cpp
+msgid "Device"
+msgstr "Eszköz"
+
+#: src/views/resourcepage.cpp
+msgid "Capacity"
+msgstr "Kapacitás"
+
+#: src/views/resourcepage.cpp
+msgid "Used"
+msgstr "Használt"
+
+#: src/views/resourcepage.cpp
+msgid "File system"
+msgstr "Fájlrendszer"
+
+#: src/views/resourcepage.cpp
+msgid "Driver"
+msgstr "Illesztőprogram"
+
+#: src/views/resourcepage.cpp
+msgid "Activity"
+msgstr "Aktivitás"
+
+#: src/views/resourcepage.cpp
+msgid "Video encoder"
+msgstr "Videókódoló"
+
+#: src/views/resourcepage.cpp
+msgid "Video decoder"
+msgstr "Videódekódoló"
+
+#: src/views/resourcepage.cpp
+msgid "Temperature"
+msgstr "Hőmérséklet"
+
+#: src/views/resourcepage.cpp
+msgid "Clock speed"
+msgstr "Órajel"
+
+#: src/views/resourcepage.cpp
+msgid "Memory clock"
+msgstr "Memóriaórajel"
+
+#: src/views/resourcepage.cpp
+msgid "Video memory"
+msgstr "Videómemória"
+
+#: src/views/resourcepage.cpp
+msgid "Power"
+msgstr "Teljesítmény"
+
+#: src/views/resourcepage.cpp
+msgid "Processor activity"
+msgstr "Processzorterhelés"
+
+#: src/views/resourcepage.cpp
+msgid "Memory usage"
+msgstr "Memóriahasználat"
+
+#: src/views/resourcepage.cpp
+msgid "Network activity"
+msgstr "Hálózati aktivitás"
+
+#: src/views/resourcepage.cpp
+msgid "Disk activity"
+msgstr "Lemezaktivitás"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics activity"
+msgstr "Grafikus terhelés"
+
+#: src/views/resourcepage.cpp
+msgid "Graphics temperature"
+msgstr "Grafikus hőmérséklet"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total} in use"
+msgstr "{used} / {total} használatban"
+
+#: src/views/resourcepage.cpp
+msgid "Physical network interfaces"
+msgstr "Fizikai hálózati csatolók"
+
+#: src/views/resourcepage.cpp
+msgid "Physical disks"
+msgstr "Fizikai lemezek"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{n} second"
+msgid_plural "{n} seconds"
+msgstr[0] "{n} másodperc"
+msgstr[1] "{n} másodperc"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "CPU {number}"
+msgstr "CPU {number}"
+
+#: src/views/resourcepage.cpp
+msgid "Not configured"
+msgstr "Nincs beállítva"
+
+#: src/views/resourcepage.cpp
+msgid "Connected"
+msgstr "Csatlakoztatva"
+
+#: src/views/resourcepage.cpp
+msgid "Disconnected"
+msgstr "Leválasztva"
+
+#: src/views/resourcepage.cpp
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+#: src/views/resourcepage.cpp
+#, python-brace-format
+msgid "{used} of {total}"
+msgstr "{used} / {total}"
+
+#: src/views/resourcepage.cpp
+msgid "Active"
+msgstr "Aktív"
+
+#: cutefish-system-monitor.desktop
+msgid "View resource usage and manage running processes"
+msgstr "Erőforrás-használat megtekintése és futó folyamatok kezelése"
+
+#: cutefish-system-monitor.desktop
+msgid "CPU;Memory;Network;Disk;Processes;"
+msgstr "CPU;Memória;Hálózat;Lemez;Folyamatok;"
