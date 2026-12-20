@@ -77,22 +77,31 @@ int ProcessList::indexOf(int pid) const
     return -1;
 }
 
-std::string ProcessList::programName(const ProcessRecord& process)
+std::string ProcessRecord::programBaseName() const
 {
-    // The kernel cuts a process name to 15 bytes; the program or script it
-    // runs names it in full. A login shell's "-bash" names nothing.
-    std::string executable = process.executable;
-    if (executable.ends_with(" (deleted)"))
-        executable.resize(executable.size() - 10);
-    std::string name = process.name;
-    for (const std::string& path : {process.program, executable}) {
-        const std::string candidate = fileName(path);
-        if (!candidate.empty() && !candidate.starts_with('-')) {
-            name = candidate;
-            break;
-        }
+    // The kernel cuts a process name to 15 bytes. A login shell's "-bash" names nothing.
+    std::string path = executable;
+    if (path.ends_with(" (deleted)"))
+        path.resize(path.size() - 10);
+    if (fileName(path) == "reef") {
+        const size_t bundle = program.find(".app/Contents/");
+        if (!helperType.empty() && bundle != std::string::npos)
+            return fileName(std::string_view(program).substr(0, bundle));
+        if (program.ends_with(".app"))
+            return completeBaseName(program);
     }
 
+    for (const std::string& source : {program, path}) {
+        const std::string candidate = fileName(source);
+        if (!candidate.empty() && !candidate.starts_with('-'))
+            return candidate;
+    }
+    return name;
+}
+
+std::string ProcessList::programName(const ProcessRecord& process)
+{
+    const std::string name = process.programBaseName();
     if (process.helperType.empty())
         return name;
     return cutefish::i18n::format(cutefish::i18n::tr("{name} ({helper})"),

@@ -192,6 +192,27 @@ bool ProcReader::parseUid(std::string_view status, uint32_t* uid)
 
 std::string ProcReader::commandArguments(std::string_view commandLine, const std::string& executable)
 {
+    if (fileName(executable) == "reef") {
+        // The loader repeats the guest path after its options when it relaunches a bundle.
+        const auto arguments = split(commandLine, '\0');
+        size_t index = 1;
+        while (index < arguments.size() && arguments[index].starts_with("--"))
+            ++index;
+        const std::string_view target = field(arguments, index);
+        if (!target.empty()) {
+            const std::string_view first = arguments.front();
+            const bool relaunched = first == target
+                                    || (!target.starts_with('/') && first.ends_with("/" + std::string(target)));
+            if (relaunched || fileName(first) == "reef") {
+                std::string program(relaunched ? first : target);
+                while (program.size() > 1 && program.back() == '/')
+                    program.pop_back();
+                program.append(commandLine.substr(target.data() + target.size() - commandLine.data()));
+                return program;
+            }
+        }
+    }
+
     // Chromium rewrites its title as a single argument joined by spaces.
     const std::string prefix = executable + ' ';
     const size_t firstNull = commandLine.find('\0');
@@ -400,6 +421,11 @@ void ProcReader::readIdentity(const std::string& path, ProcessRecord* process) c
 
     const std::string executableName = fileName(executable);
     process->displayName = executableName.empty() ? process->name : executableName;
+    if (executableName == "reef") {
+        if (field(split(commandLine, '\0'), 1) == "--mach-broker")
+            process->program = "mach-broker";
+        process->displayName = process->programBaseName();
+    }
     process->iconName = "application-x-executable";
 }
 

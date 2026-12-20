@@ -9,6 +9,8 @@
 
 struct ProcessRecord
 {
+    std::string programBaseName() const;
+
     int pid = 0;
     int parentPid = 0;
     uint32_t uid = 0;
