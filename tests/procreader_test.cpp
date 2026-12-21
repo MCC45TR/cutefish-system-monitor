@@ -91,6 +91,48 @@ TEST(ProcReaderTest, ProcessNamesAndFields)
     EXPECT_EQ(ProcessList::programName(helper), "fixture-app (Renderer)");
 }
 
+TEST(ProcReaderTest, LoadedProgramsKeepTheirNamesAndHelperRoles)
+{
+    TemporaryDirectory directory;
+    const std::string proc = directory.path() + "/proc";
+    ASSERT_TRUE(writeFile(proc + "/stat", "cpu 100 0 50 850 0 0 0 0\n"));
+    ASSERT_TRUE(writeFile(proc + "/meminfo", "MemTotal: 1000 kB\n"));
+    const std::string browser = "/Apps/Test Browser.app/Contents/MacOS/Test Browser";
+    const std::string helper = "/Apps/Test Browser.app/Contents/Helpers/Worker.app/Contents/MacOS/Worker";
+    const std::vector<std::string> commands = {
+        commandLine({browser, "--launch-items", browser, "--verbose"}),
+        commandLine({helper, "--exception-ports=1", helper, "--type=renderer"}),
+        commandLine({"/usr/bin/reef", "--argv0=worker", helper, "--type=gpu-process"}),
+        commandLine({"reef", "--mach-broker"}),
+        commandLine({helper, helper.substr(6), "--type=renderer"}),
+        commandLine({"reef", "Test Browser.app/", "-ReefHeadless", "YES"}),
+    };
+    int pid = 100;
+    for (const auto& command : commands) {
+        const std::string path = proc + "/" + std::to_string(pid);
+        ASSERT_TRUE(writeFile(path + "/stat", processStat(pid, "worker", 0, 1000)));
+        ASSERT_TRUE(writeFile(path + "/cmdline", command));
+        fs::create_symlink("/usr/bin/reef", path + "/exe");
+        ++pid;
+    }
+
+    ProcReader reader(proc, directory.path() + "/sys");
+    const auto snapshot = reader.sample();
+    const auto& processes = snapshot.processes;
+    ASSERT_EQ(processes.size(), commands.size());
+    EXPECT_EQ(processes[0].displayName, "Test Browser");
+    EXPECT_EQ(processes[1].displayName, "Test Browser");
+    EXPECT_EQ(ProcessList::programName(processes[1]), "Test Browser (Renderer)");
+    EXPECT_EQ(ProcessList::programName(processes[2]), "Test Browser (GPU)");
+    EXPECT_EQ(processes[2].program, helper);
+    EXPECT_EQ(processes[2].executable, "/usr/bin/reef");
+    EXPECT_TRUE(processes[2].command.starts_with("/usr/bin/reef --argv0=worker "));
+    EXPECT_EQ(processes[3].displayName, "mach-broker");
+    EXPECT_EQ(processes[4].program, helper);
+    EXPECT_EQ(ProcessList::programName(processes[4]), "Test Browser (Renderer)");
+    EXPECT_EQ(processes[5].displayName, "Test Browser");
+}
+
 TEST(ProcReaderTest, SamplingAndPidReuse)
 {
     TemporaryDirectory directory;
